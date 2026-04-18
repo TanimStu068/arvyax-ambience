@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Forest Focus",
+    "tag": "focus",
+    "durationSeconds": 180,
+    "description": "Immerse yourself in the calming sounds of a peaceful forest. The gentle rustle of leaves and distant bird songs create the perfect environment for deep focus and concentration.",
+    "sensoryRecipe": ["Breeze", "Binaural", "Soft Rain"],
+    "imageUrl": "assets/images/forest.jpg",
+    "audioUrl": "assets/audio/forest_sound.wav"
+  },
+  {
+    "id": "2",
+    "title": "Ocean Calm",
+    "tag": "calm",
+    "durationSeconds": 240,
+    "description": "Let the rhythmic waves wash away your stress. This serene ocean ambience brings tranquility and peace to your mind.",
+    "sensoryRecipe": ["Warm Light", "Mist", "Soft Rain"],
+    "imageUrl": "assets/images/ocean.jpg",
+    "audioUrl": "assets/audio/forest_sound.wav"
+  },
+  {
+    "id": "3",
+    "title": "Deep Sleep",
+    "tag": "sleep",
+    "durationSeconds": 300,
+    "description": "Drift into deep relaxation with this gentle night ambience. Perfect for meditation and sleep.",
+    "sensoryRecipe": ["Breeze", "Warm Light", "Binaural"],
+    "imageUrl": "assets/images/night.jpg",
+    "audioUrl": "assets/audio/forest_sound.wav"
+  },
+  {
+    "id": "4",
+    "title": "Morning Reset",
+    "tag": "reset",
+    "durationSeconds": 120,
+    "description": "Start your day with clarity and purpose. This refreshing ambience helps reset your mind for the day ahead.",
+    "sensoryRecipe": ["Mist", "Soft Rain", "Breeze"],
+    "imageUrl": "assets/images/morning.jpg",
+    "audioUrl": "assets/audio/forest_sound.wav"
+  },
+  {
+    "id": "5",
+    "title": "Mountain Peace",
+    "tag": "calm",
+    "durationSeconds": 210,
+    "description": "Find your center in the majestic mountains. The crisp air and gentle winds bring inner peace.",
+    "sensoryRecipe": ["Breeze", "Mist", "Warm Light"],
+    "imageUrl": "assets/images/mountain.jpg",
+    "audioUrl": "assets/audio/forest_sound.wav"
+  },
+  {
+    "id": "6",
+    "title": "Rainy Day",
+    "tag": "focus",
+    "durationSeconds": 195,
+    "description": "The soothing sound of rain creates the perfect backdrop for creative work and deep thinking.",
+    "sensoryRecipe": ["Soft Rain", "Binaural", "Warm Light"],
+    "imageUrl": "assets/images/rain.jpg",
+    "audioUrl": "assets/audio/forest_sound.wav"
+  }
+]
