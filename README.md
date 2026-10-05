@@ -42,6 +42,7 @@ A calming mindfulness application for focus, relaxation, and emotional journalin
 📁 Architecture Explanation
 Folder Structure
 text
+```
 lib/
 ├── main.dart                 # App entry point
 ├── myapp.dart               # Main app widget with providers
@@ -118,6 +119,7 @@ assets/
 │   └── ambiences.json       # 6 ambiences configuration
 └── icon/                    # App icon
     └── app_icon.png
+```
 State Management Approach
 Provider is used for state management with a clean separation of concerns:
 
@@ -128,6 +130,7 @@ PlayerProvider	Controls audio playback state
 SessionProvider	Manages active session state and timer
 Data Flow Diagram
 text
+```
 ┌─────────────┐
 │  User Action │
 └──────┬──────┘
@@ -152,9 +155,12 @@ text
 │  Hive/Assets │ ← Local Storage
 └─────────────┘
 
+
 Then: Provider notifies UI → UI rebuilds
+
+```
 How Data Flows (Example: Saving a Journal Entry)
-text
+```text
 1. User taps "Save Reflection" on ReflectionScreen
 2. ReflectionScreen calls _saveReflection() 
 3. Calls journalProvider.addEntry(entry)
@@ -163,6 +169,7 @@ text
 6. StorageService saves to Hive box
 7. JournalProvider calls loadEntries() and notifyListeners()
 8. UI updates with new entry
+```
 📦 Packages Used
 Package	Purpose	Why Chosen
 provider ^6.1.5	State management	Simple, lightweight, follows Flutter's reactive pattern, no boilerplate
@@ -213,7 +220,7 @@ Bonus Features (Option 2)
 ✅ Dark mode support with theme tokens
 
 🔄 User Journey
-text
+```text
 ┌─────────────────────────────────────────────────────────────┐
 │ 1. HOME SCREEN                                              │
 │    Browse/Filter 6 ambiences → Tap an ambience              │
@@ -240,6 +247,7 @@ text
 │ 5. JOURNAL HISTORY SCREEN                                   │
 │    View all reflections → Tap to read full entry            │
 └─────────────────────────────────────────────────────────────┘
+```
 🎨 UI/UX Design Principles
 Calm & Minimal: Apple-like simplicity with generous spacing
 
@@ -402,6 +410,7 @@ Platform	Support	Notes
 Android (API 21+)	✅ Fully supported	Tested on vivo Y1s (low-end)
 iOS (12+)	✅ Fully supported	Requires iOS device for testing
 Web	⚠️ Partial	Audio needs adjustment for web
+
 🔧 Troubleshooting
 Common Issues:
 Issue: App crashes on older devices
@@ -423,9 +432,6 @@ Solution: Run flutter clean then flutter pub get then rebuild
 Issue: Hive initialization error
 Solution: Make sure await Hive.initFlutter() is called before using any boxes
 
-📄 License
-This project is submitted for ArvyaX Flutter Developer Interview Assignment.
-
 
 Provider package for simple state management
 
@@ -442,11 +448,9 @@ Time spent: ~7 hours
 
 Copyright © 2026 Tanim Mahmud. All rights reserved.
 
+This project is submitted for ArvyaX Flutter Developer Interview Assignment.
+
 This repository is publicly available for viewing and portfolio purposes.
 The source code may not be copied, modified, distributed, or reused
 without prior written permission.
-bash
-git add screenshots/
-git add README.md
-git commit -m "Add README and screenshots"
-git push
+
