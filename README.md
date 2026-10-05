@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7223290-1609-4480-9f57-02dffd411696" /># 🌿 ArvyaX Ambience App
 
 A calming mindfulness application for focus, relaxation, and emotional journaling. Built with Flutter following clean architecture principles.
 
