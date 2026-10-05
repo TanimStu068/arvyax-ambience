@@ -1,4 +1,4 @@
-# 🌿 ArvyaX Ambience App
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7223290-1609-4480-9f57-02dffd411696" /># 🌿 ArvyaX Ambience App
 
 A calming mindfulness application for focus, relaxation, and emotional journaling. Built with Flutter following clean architecture principles.
 
@@ -37,23 +37,8 @@ A calming mindfulness application for focus, relaxation, and emotional journalin
 
 ### Steps
 
-1. **Clone the repository**
-```bash
-git clone https://github.com/TanimStu068/arvyax-ambience.git
-cd arvyax-ambience
-Get dependencies
 
-bash
-flutter pub get
-Run the app
 
-bash
-flutter run
-Build APK (Android)
-
-bash
-flutter build apk --release
-The APK will be generated at: build/app/outputs/flutter-apk/app-release.apk
 
 📁 Architecture Explanation
 Folder Structure
@@ -442,15 +427,6 @@ Solution: Make sure await Hive.initFlutter() is called before using any boxes
 📄 License
 This project is submitted for ArvyaX Flutter Developer Interview Assignment.
 
-👨‍💻 Author
-Tanim Mahmud
-
-GitHub: TanimStu068
-
-Email: tanim.mahmud@example.com
-
- Acknowledgments
-Flutter team for amazing framework
 
 Provider package for simple state management
 
@@ -462,22 +438,14 @@ Built with Flutter & ❤️
 
 Time spent: ~7 hours
 
-text
 
-## Also create the screenshots folder and add your images:
+## 📄 License
 
-```bash
-# Create screenshots folder in your project
-mkdir screenshots
+Copyright © 2026 Tanim Mahmud. All rights reserved.
 
-# Copy your 5 screenshots to this folder with these names:
-# - home.png
-# - details.png
-# - player.png  
-# - reflection.png
-# - journal.png
-Then commit and push:
-
+This repository is publicly available for viewing and portfolio purposes.
+The source code may not be copied, modified, distributed, or reused
+without prior written permission.
 bash
 git add screenshots/
 git add README.md
